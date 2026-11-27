@@ -1,1 +1,50 @@
-# aiomoney
+# AIO Money
+
+**Official project name:** AIO Money  
+**Portfolio:** AIO Digital Office  
+**Repository:** Private  
+**Project language:** Brazilian Portuguese (PT-BR)
+
+AIO Money is an independent product and project in the AIO portfolio. It must remain distinct from HUMANOVA and from shared AIO operating infrastructure.
+
+## Project purpose
+
+The project maintains its own product identity, requirements, architecture, financial/business rules, decisions, documentation, and evidence. The canonical operational project record and reconciliation history are maintained in the AIO Money Notion workspace.
+
+This Git repository is a code and engineering workspace. It does not automatically become the canonical source for project decisions, financial records, business data, or operational documentation.
+
+## Canonical project references
+
+The current project workspace identifies these principal records:
+- **DOC-07 — Prompt Mestre Completo do AIO Money:** product and project context.
+- **DOC-00 — Índice Mestre de Trabalho e Fontes Canônicas:** document and source index.
+- **ADM-REG-001 — Registro Mestre:** decisions, changes, and reconciliation history.
+- **ADM-ARQ-001 — Arquitetura Documental:** documented project architecture.
+
+Consult the current Notion records before changing project behavior or treating a document/version as canonical. Preserve historical versions and unresolved conflicts; do not infer equivalence or synchronization.
+
+## Reconciliation and evidence status
+
+The project workspace records unresolved reconciliation and validation items, including historical B-03/B-04 blockers and differences between candidate and canonical document versions. The status of those items must be checked against the latest project records before any implementation or release decision.
+
+A previous project snapshot recorded:
+- evidence takes precedence over declared status;
+- candidate versions are not promoted to canonical without explicit evidence and approval;
+- external parity and synchronization must not be claimed without readback;
+- runtime, database, and user-validation results must be tied to their exact evidence.
+
+These are integrity rules, not claims that the current codebase has passed tests or is production-ready.
+
+## Repository working rules
+
+- Preserve source history, IDs, provenance, and version lineage.
+- Keep AIO Money separate from HUMANOVA and other portfolio ventures.
+- Do not import legacy archives or external project packages as canonical code without provenance review.
+- Never commit secrets, credentials, personal financial data, or live customer records.
+- Distinguish APPROVED, IMPLEMENTED, TESTED, VERIFIED, and SYNCED.
+- A successful build or test does not by itself establish product acceptance or financial correctness.
+- No external integration, paid service, production deployment, or irreversible change is authorized by this README.
+
+## Current repository baseline
+
+The default branch currently contains this project identity and governance README. Further source-code and artifact reconciliation must be documented separately, with file-level provenance and evidence. Do not infer that historical project documents, workbooks, SQLite databases, or ZIP archives have been imported into this repository.
