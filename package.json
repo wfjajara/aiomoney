@@ -1,0 +1,14 @@
+{
+  "name": "aiomoney",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Declared identity/governance placeholder for the AIO Money product (canonical records in Notion). No own product code yet; see docs/architecture/ARCHITECTURE.md (options A/B/C and gated phases).",
+  "type": "module",
+  "scripts": {
+    "verify": "node scripts/verify.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "UNLICENSED"
+}
