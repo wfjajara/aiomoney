@@ -1,5 +1,7 @@
 # Verification — aiomoney
 
+> Gate estrutural apenas; nenhuma verificação de correção financeira existe ou é afirmada.
+
 ## Comandos
 
 ```bash

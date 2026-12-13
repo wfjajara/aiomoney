@@ -2,7 +2,11 @@
 
 > Estado honesto: **placeholder de identidad/governanca do AIO Money**.
 > Sem codigo de produto, sem suite. As decisoes canonicas vivem no Notion
-> (DOC-07, ADM-REG-001, ADM-ARQ-001); blockers B-03/B-04 abertos.
+> (DOC-07, DOC-00, ADM-REG-001, ADM-ARQ-001 — canonico fora do Git; nao
+> duplicar conteudo aqui); blockers B-03/B-04 abertos.
+
+## Segurança
+- [Security model](security/README.md) — regras de nunca-expor e invariante financeira (design); reporte de vulnerabilidade em [../SECURITY.md](../SECURITY.md).
 
 ## Operacao / status
 - [Backlog / pendencias](operations/backlog.md)
