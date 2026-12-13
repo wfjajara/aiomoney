@@ -35,3 +35,4 @@ node scripts/verify.mjs     # equivalente direto
   tooling: Node 24 (`.nvmrc`).
 - Baseline congelada: tag `preservation/2026-12-12-pre-identity` =
   `4512bfce2c5fd7c8e3a38e30a8dad1a1fa433171`.
+- 2026-12-13 (organizacao repo-a-repo): verify required completo (incl. `.gitattributes`/`.gitignore`/`CODEOWNERS`), `engines.node` alinhado ao pin 24 do `.nvmrc`, CI sem filtro `paths:`; `node scripts/verify.mjs` ALL OK local (HEAD base `8c7bda1`).

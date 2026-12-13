@@ -38,6 +38,7 @@ logs/
 .DS_Store
 Thumbs.db
 .idea/
+.vscode/
 *.swp
 
 # AIOX Local (AIOX)
