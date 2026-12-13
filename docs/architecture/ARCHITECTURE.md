@@ -1,12 +1,18 @@
 # Architecture — aiomoney
 
-Documento vivo de arquitetura. Decisoes datadas ficam em `docs/reports/`;
-este arquivo descreve o estado atual, as opcoes avaliadas e o plano adotado.
+Documento vivo de arquitetura. Decisões datadas futuras ficam em
+`docs/reports/YYYY-MM-DD-<slug>.md` (hoje só a exceção declarada em
+`docs/reports/README.md`: o relatório de 2026-12-12 foi removido da
+árvore por segurança em 2026-12-13 — `abe95f1`/`9db5abc` — e permanece
+apenas no histórico git, `bc4753e`). Este arquivo descreve o estado
+atual, as opções avaliadas e o plano adotado.
 
 ## O que o repo e (realidade verificada)
 
-Um **placeholder de identidade/governanca** do AIO Money: repositorio privado
-com zero codigo de produto (em `main`, em qualquer branch e em todo o
+Um **placeholder de identidade/governanca** do AIO Money: repositorio
+(atualmente **publico** no GitHub, verificado via API em 2026-12-13 —
+decisao de visibilidade registrada no backlog) com zero codigo de
+produto (em `main`, em qualquer branch e em todo o
 historico). A intencao do produto existe por escrito no README de identidade
 (resgatado p/ `main` nesta onda; branch de origem preservada) e, como
 canonico operacional, no Notion (DOC-07 Prompt Mestre, DOC-00, ADM-REG-001,
@@ -27,7 +33,9 @@ dos arquivos historicos (documentos/SQLite/ZIP) foi importado p/ ca.
 
 - **Fase 0 — Congelar (aplicada 2026-12-12):** baseline `main@4512bfc`
   preservada pela tag `preservation/2026-12-12-pre-identity`; inventa-
-  rio completo no relatorio da rodada.
+  rio completo no relatorio da rodada (hoje apenas no historico git
+  `bc4753e`; removido da arvore por seguranca em 2026-12-13 — ver
+  `docs/reports/README.md`).
 - **Fase 1 — Resgatar a identidade (aplicada 2026-12-12):** README de
   identidade da branch docs (`673f3d8…`, merge-tree limpo, diff so no
   README) graftado p/ `main` com header de status de placeholder; branch
@@ -38,7 +46,8 @@ dos arquivos historicos (documentos/SQLite/ZIP) foi importado p/ ca.
   placeholder + `ci.yml`; CONTRIBUTING com o gate real.
 - **Fase 3 — Gate de decisao (CEO + readback do Notion):** evidenciar
   DOC-07/ADM-REG-001/ADM-ARQ-001, resolver B-03/B-04 e a divergencia
-  candidato × canonico; so entao ADR decide B (bootstrap: codigo so em
+  candidato × canonico; so entao ADR (em `docs/decisions/`, lar unico
+  ja declarado) decide B (bootstrap: codigo so em
   `src/`/`app/` proprios, testes antes da primeira regra financeira) ou
   revisita C. Nenhuma integracao externa paga, Supabase ou dado
   financeiro real antes do ADR.

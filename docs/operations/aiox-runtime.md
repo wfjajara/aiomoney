@@ -20,8 +20,9 @@
   `version` e `mode`.
 - **Deps do snapshot:** `.aiox-core` (26 alertas no GitHub) e
   health-dashboard (38, prod-only 3) sao escopo vendor — remediacao via
-  upgrade do snapshot ou PRs Dependabot triados (`dependabot.yml` agrupado
-  criado nesta onda); nunca merges individuais de lock vendorizado sem
-  teste do runtime. Nao ha manifesto de produto na raiz.
+  upgrade do snapshot ou PRs Dependabot triados (`dependabot.yml` weekly,
+  limite 3 PRs por ecossistema, sem bloco `groups:`); nunca merges
+  individuais de lock vendorizado sem teste do runtime. O `package.json`
+  da raiz e tooling-only (gate `verify`, zero dependencias de produto).
 - **Nota:** `.aiox-core/product/` e definicao de produto do framework
   AIOX, nao do AIO Money — nao confundir.

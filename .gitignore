@@ -46,6 +46,15 @@ Thumbs.db
 .claude/settings.local.json
 .aiox/install-log.txt
 
+# Financial-data dumps & local artefacts (never commit financial data
+# inside this repo — see docs/security/README.md). Targeted patterns only.
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+*.ofx
+*.qif
+
 # Personal/local Claude skills mirrored from the global canonical skills dir.
 # Not part of the framework allowlist in validate-claude-integration.js; local only.
 .claude/skills/orca-*/
