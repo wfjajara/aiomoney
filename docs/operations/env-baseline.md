@@ -1,6 +1,8 @@
 # Environment baseline — aiomoney
 
 Fonte unica de ambiente deste repo. O `.env.example` anotado aponta para ca.
+Perfil de maquina do owner: `aio-setup-playbook/profiles/wfjajara-windows.md`
+(repo vizinho `aio-setup-playbook`; nao duplicar caminhos absolutos aqui).
 
 ## Codigo proprio
 

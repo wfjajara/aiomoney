@@ -13,7 +13,9 @@
 
 **Official project name:** AIO Money  
 **Portfolio:** AIO Digital Office  
-**Repository:** Private  
+**Repository:** GitHub `wfjajara/aiomoney` — currently public (verified
+2026-12-13); a visibility decision is tracked in
+`docs/operations/backlog.md`  
 **Project language:** Brazilian Portuguese (PT-BR)
 
 AIO Money is an independent product and project in the AIO portfolio. It must remain distinct from HUMANOVA and from shared AIO operating infrastructure.
@@ -56,6 +58,17 @@ These are integrity rules, not claims that the current codebase has passed tests
 - A successful build or test does not by itself establish product acceptance or financial correctness.
 - No external integration, paid service, production deployment, or irreversible change is authorized by this README.
 
-## Current repository baseline
+## Repository layout and verification
 
-The default branch currently contains this project identity and governance README. Further source-code and artifact reconciliation must be documented separately, with file-level provenance and evidence. Do not infer that historical project documents, workbooks, SQLite databases, or ZIP archives have been imported into this repository.
+The default branch contains this identity/governance README plus the
+AIOX-standard documentation surface (see
+[`docs/README.md`](docs/README.md) index): living operations docs
+(backlog, verification, env baseline, AIOX runtime), architecture,
+security model, the structural gate `npm run verify`
+(`scripts/verify.mjs`, Node 24), and GitHub CI. There is still no
+product code, test suite, or lint target — by design, until the
+Notion→ADR gate above. Further source-code and artifact
+reconciliation must be documented separately, with file-level
+provenance and evidence. Do not infer that historical project
+documents, workbooks, SQLite databases, or ZIP archives have been
+imported into this repository.
